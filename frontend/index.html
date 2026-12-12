@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VEC VoiceConnect AI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+
+        <header>
+            <h1>VEC VoiceConnect AI</h1>
+            <p>Your friendly admission enquiry assistant</p>
+            <span id="status">● Ready to chat</span>
+        </header>
+
+        <main id="chat-box">
+            <div class="message bot">
+                Vanakkam! Welcome to Velammal Engineering College.
+                How can I help you with admissions today?
+            </div>
+        </main>
+
+        <footer>
+            <input
+                type="text"
+                id="message"
+                placeholder="Type your message..."
+            >
+
+                
+<select id="voice-language">
+    <option value="ta-IN">Tamil</option>
+    <option value="en-IN">English</option>
+    <option value="en-IN">Thanglish</option>
+</select>
+
+           
+            <button id="mic-btn" type="button">
+                🎙️ Speak
+            </button>
+
+            <button id="send-btn" type="button">
+                Send
+            </button>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
